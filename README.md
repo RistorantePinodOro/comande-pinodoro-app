@@ -4,7 +4,7 @@ App Android del Ristorante Pino d'Oro per le comande in cucina e al bar. I camer
 
 È un'app per uso interno, sviluppata dal ristorante per il proprio personale. Non è in vendita.
 
-Qui ci sono solo i file di installazione (APK): l'app controlla da sola questa pagina e propone l'aggiornamento quando esce una versione nuova.
+Qui ci sono solo i file di installazione: l'APK per Android e, dalla 7.7, `comande-pinodoro.msi` per Windows (con la sua firma, `comande-pinodoro.msi.sig`). L'app e il programma controllano da soli questa pagina e propongono l'aggiornamento quando esce una versione nuova; il programma per Windows installa solo un file con la firma del ristorante.
 
 L'ultima versione è sempre in [Releases](../../releases/latest).
 
