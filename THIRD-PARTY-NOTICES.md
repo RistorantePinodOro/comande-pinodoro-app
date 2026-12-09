@@ -14,6 +14,18 @@ L'app **Comande Pino d'Oro** contiene le librerie open source elencate qui sotto
 
 L'elenco corrisponde alle librerie incluse nella versione 5.1 dell'app (25 novembre 2026). Queste librerie sono usate senza modifiche.
 
+## Programma per Windows (dalla versione 7.7)
+
+Il programma per Windows contiene NanoHTTPD, Kotlin, kotlinx.coroutines e le librerie qui sopra che hanno una versione per computer, e in più:
+
+| Componente | Titolare dei diritti | Licenza |
+|---|---|---|
+| Compose Multiplatform 1.13 (Runtime, UI, Foundation, Material 3) e Skiko 0.156 | Copyright JetBrains s.r.o. and respective authors | Apache License 2.0 |
+| AndroidX Lifecycle, SavedState, NavigationEvent (versioni desktop) | Copyright The Android Open Source Project | Apache License 2.0 |
+| Skia (dentro Skiko) | Copyright Google LLC | BSD a 3 clausole (stesso testo di NanoHTTPD qui sotto, con il nome di Google) |
+| JSON-java (org.json) 20260814 | Sean Leary e collaboratori | Pubblico dominio |
+| Ambiente Java: Eclipse Temurin 17 (OpenJDK) | Oracle and/or its affiliates e collaboratori | GNU GPL v2 con Classpath Exception: i testi completi sono nella cartella `runtime\legal` del programma installato |
+
 ## BSD a 3 clausole (NanoHTTPD)
 
 ```
