@@ -11,6 +11,8 @@ L'app **Comande Pino d'Oro** contiene le librerie open source elencate qui sotto
 | JetBrains Java Annotations | Copyright JetBrains s.r.o. | Apache License 2.0 |
 | JSpecify 1.0.0 | Copyright The JSpecify Authors | Apache License 2.0 |
 | Guava ListenableFuture 1.0 | Copyright The Guava Authors | Apache License 2.0 |
+| ZXing core 3.5.3 (disegna il QR del principale; dalla versione 8.1) | Copyright ZXing authors | Apache License 2.0 |
+| ZXing Android Embedded 4.3.0 (lettore di QR con la fotocamera; dalla versione 8.1) | Copyright (C) 2012-2018 ZXing authors, Journey Mobile | Apache License 2.0 |
 
 L'elenco corrisponde alle librerie incluse nella versione 5.1 dell'app (25 novembre 2026). Queste librerie sono usate senza modifiche.
 
@@ -24,6 +26,7 @@ Il programma per Windows contiene NanoHTTPD, Kotlin, kotlinx.coroutines e le lib
 | AndroidX Lifecycle, SavedState, NavigationEvent (versioni desktop) | Copyright The Android Open Source Project | Apache License 2.0 |
 | Skia (dentro Skiko) | Copyright Google LLC | BSD a 3 clausole (stesso testo di NanoHTTPD qui sotto, con il nome di Google) |
 | JSON-java (org.json) 20260814 | Sean Leary e collaboratori | Pubblico dominio |
+| ZXing core 3.5.3 (dalla versione 8.1) | Copyright ZXing authors | Apache License 2.0 |
 | Ambiente Java: Eclipse Temurin 17 (OpenJDK) | Oracle and/or its affiliates e collaboratori | GNU GPL v2 con Classpath Exception: i testi completi sono nella cartella `runtime\legal` del programma installato |
 
 ## BSD a 3 clausole (NanoHTTPD)
